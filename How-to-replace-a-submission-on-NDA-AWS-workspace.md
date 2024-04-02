@@ -1,17 +1,17 @@
-#### NDA provided documentation:
+#### NDA provided documentation
 
 https://s3.amazonaws.com/nda.nih.gov/Documents/Tutorials/HowToProvideCorrectedFiles%20v2.pdf
 
 <br>
 
-#### Also revisit Tashrif's NDAR Zendesk tickets:
+#### Also revisit Tashrif's NDAR Zendesk tickets
   * 502778
   * 466069
   * 50986
 
 <br>
 
-#### A few important replies:
+#### A few important replies
   
   * 500986
 
@@ -37,3 +37,10 @@ https://s3.amazonaws.com/nda.nih.gov/Documents/Tutorials/HowToProvideCorrectedFi
   ![image](https://github.com/AMP-SCZ/utility/assets/35086881/e45b639e-fc80-4c46-88d8-475c9eeab377)
 
 
+<br>
+
+#### Script for replacement
+
+`utility/nda-transform/submit.sh`
+
+https://github.com/AMP-SCZ/utility/blob/a9446023c97629ae9d44454f1b064e50c17569f9/nda-transform/submit.sh#L102-L108
